@@ -1,0 +1,40 @@
+* {box-sizing:border-box}
+body {margin:0; background:#fff; color:#212121; font:17px/1.65 "Open Sans","Segoe UI",Arial,sans-serif}
+.wrap {width:min(1060px,90%); margin:0 auto}
+a {color:#212121; text-decoration:underline; text-underline-offset:.15em}
+a:hover {color:#0b6e8a}
+h1,h2,.site {font-family:Oswald,"Bahnschrift SemiCondensed","Roboto Condensed","Arial Narrow",sans-serif}
+header {position:absolute; top:0; left:0; right:0}
+header .wrap {width:auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem; padding:.7rem 1.7rem}
+.site {font-size:1.35rem; text-decoration:none}
+nav {display:flex; flex-wrap:wrap; gap:.5rem; font-size:.94rem}
+nav a {text-decoration:none; padding:.1rem .65rem}
+nav a[aria-current] {background:#212121; color:#fff}
+.banner {background:linear-gradient(175deg,#e8f4f1 0%,#bfe6ea 28%,#7cc9d6 42%,#d5efee 56%,#8fd0db 72%,#eef8f6 100%); height:400px; display:flex; align-items:center; text-align:center}
+.banner h1 {margin:0; font-size:clamp(2.2rem,7vw,4.7rem); line-height:1.2; text-transform:uppercase; border-bottom:12px solid #fdd835; padding-bottom:.4rem; overflow-wrap:anywhere}
+main {padding:1.4rem 0 3rem; min-height:50vh}
+h2 {font-size:2.1rem; font-weight:500; text-transform:uppercase; margin:1.8rem 0 .6rem; line-height:1.3}
+h3 {font-size:1rem; margin:1.8rem 0 .3rem}
+p {margin:.7rem 0}
+ul {list-style:square; padding-left:2.4rem; margin:.4rem 0}
+li {margin:.35rem 0}
+.date {color:#666; font-size:.92rem; margin-top:0}
+.intro {display:grid; grid-template-columns:260px 1fr; gap:2.2rem; align-items:start; margin-top:.4rem}
+.intro img {width:100%; height:auto; margin-top:.4rem}
+.intro p:first-child {margin-top:0}
+.button {display:inline-block; background:#212121; color:#fff; padding:.4rem 1rem; text-decoration:none}
+.button:hover {color:#fdd835}
+.paper {padding:.35rem 0 .9rem}
+.cite {margin-top:0; overflow-wrap:anywhere}
+.label {font-weight:bold}
+figure {margin:.8rem 0; text-align:center}
+figure img {max-width:min(100%,680px); max-height:340px; width:auto; height:auto}
+figure img.tri-level {max-height:420px}
+figcaption {color:#666; font-size:.85rem; margin-top:.3rem}
+summary {cursor:pointer; font-weight:bold; font-size:.92rem}
+footer {border-top:1px solid #ddd; color:#666; font-size:.85rem; padding:1rem 0 1.5rem}
+@media (max-width:760px) {header {position:static} .banner {height:210px} .intro {grid-template-columns:1fr} .intro img {max-width:260px}}
+.gallery {display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1.2rem; align-items:start}
+.gallery figure {margin:.4rem 0}
+.gallery img {width:100%; height:240px; max-height:none; max-width:100%; object-fit:cover}
+figure.small img {max-width:min(100%,520px)}
