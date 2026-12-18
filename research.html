@@ -2,85 +2,48 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research · Tran Kim Nhat</title>
-<meta name="description" content="Projects on wind integration, smart charging and power system control.">
-<meta property="og:image" content="https://trankimnhat.github.io/images/photo.jpg">
+<meta name="description" content="My research experience at VinUniversity in Hanoi and DUT in Da Nang.">
+<meta property="og:image" content="https://trankimnhat.github.io/images/research/lab.jpg">
 <link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
+<script>
+if (['#vpp','#digital-twin','#khanh-hoa','#solar','#wind'].includes(location.hash)) {
+  location.replace('projects.html' + location.hash)
+}
+</script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="brand" href="index.html"><svg width="39" height="32" viewBox="0 0 40 32" aria-hidden="true"><path d="M0 16H5C10 16 10 3 15 3S20 29 25 29S30 16 35 16H40" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="25" cy="16" r="3" fill="#b34e2b"/></svg>Tran Kim Nhat</a><nav><a href="index.html" >Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html" >Publications</a><a href="writing.html" >Writing</a><a class="cv" href="files/Tran-Kim-Nhat-CV.pdf">CV ↗</a></nav></div></header>
+<header><div class="wrap bar"><a class="brand" href="index.html"><svg width="39" height="32" viewBox="0 0 40 32" aria-hidden="true"><path d="M0 16H5C10 16 10 3 15 3S20 29 25 29S30 16 35 16H40" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="25" cy="16" r="3" fill="#b34e2b"/></svg>Tran Kim Nhat</a><nav><a href="index.html" >Home</a><a href="research.html" aria-current="page">Research</a><a href="projects.html">Projects</a><a href="publications.html" >Publications</a><a href="writing.html" >Writing</a></nav></div></header>
 <main class="wrap research-page" id="main">
 <h1>Research</h1>
-<section class="experience">
-<h2>Research Experience</h2>
-<article id="learning">
-<div><h3>Research Assistant</h3><p class="date">Oct. 2025 – Oct. 2026 · Hanoi</p></div>
-<div><p><strong>Center for Environmental Intelligence, VinUniversity</strong></p>
-<p id="charging">I worked with Dr. Nguyen Phi Long on forecasting and control for EV charging stations and virtual power plants. I combined mathematical optimization and reinforcement learning to coordinate charging and battery storage.</p></div>
-</article>
-<article id="grids">
-<div><h3>Research Intern</h3><p class="date">Sep. 2022 – Sep. 2025 · Da Nang</p></div>
-<div><p><strong>Faculty of Electrical Engineering, The University of Danang – University of Science and Technology</strong></p>
-<p>With Dr. Trinh Trung Hieu, I studied how to set converter operating points in multi-terminal HVDC grids with renewable generation. I also simulated how EV charging affects distribution networks.</p>
-<figure class="small"><img loading="lazy" src="images/papers/mtdc.png" alt="Forecasting, scheduling and replay for a multi-terminal HVDC grid"><figcaption>Multi-terminal HVDC grid: forecasting, scheduling and replay</figcaption></figure></div>
-</article>
+<section class="memoir" id="learning">
+<div><small>Hanoi · Oct. 2025 – Oct. 2026</small>
+<h2>VinUniversity</h2>
+<p class="date">Research Assistant<br>Center for Environmental Intelligence<br>Dr. Nguyen Phi Long</p></div>
+<div class="prose" id="charging">
+<p>When I joined VinUniversity, I came back to a question I had first studied in Da Nang. What happens to the grid when several drivers plug in at once? This time I could look at the problem from inside a charging station.</p>
+<p>A battery schedule can look sensible in the morning and be out of date by lunch. A driver arrives early, a cloud passes over the solar panels, and suddenly the station needs more power than we expected. Part of my work was figuring out which decisions could wait until we knew who had actually arrived.</p>
+<p>At the pilot station, we used measurements from the equipment to test our ideas in a digital twin. That meant I could replay the same day with different charging decisions while the real chargers continued serving drivers.</p>
+</div>
+<div class="pictures"><figure><img loading="lazy" src="images/research/lab.jpg" alt="Colleagues examining a laboratory setup"><figcaption>Working with the equipment in the lab.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/panel-visit.jpg" alt="The open electrical cabinet at the station"><figcaption>Inside the station’s electrical cabinet.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/station-visit.jpg" alt="A discussion beside the station diagram"><figcaption>Tracing the connections between the grid, battery and chargers.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/canopy-visit.jpg" alt="Solar panels viewed from below"><figcaption>Under the solar canopy.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/vinuni.jpg" alt="A group gathered in a classroom at VinUniversity"><figcaption>A group photo at VinUniversity.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/horizons.jpg" alt="Conference participants gathered in Hanoi"><figcaption>HORIZONS 2026 · Optimization for Sustainability.</figcaption></figure></div>
 </section>
-<section class="project-list">
-<h2>Projects</h2>
-<article id="vpp">
-<h3>AI-based Forecasting and Optimal Scheduling for EV-Based Virtual Power Plants</h3>
-<p class="date">Mar. 2026 – Oct. 2026</p>
-<p>I designed a virtual power plant that coordinates EV charging stations. I developed forecasts of renewable generation and charging demand, used them to schedule flexible resources and built a software-in-the-loop testbed to evaluate the control algorithms.</p>
-<p>The project brought together VinUniversity, SK Innovation and South East Asia Investment Pte. Ltd.</p>
-<div class="gallery pair">
-<figure><img loading="lazy" src="images/papers/vpp.png" alt="Three-layer price-coordinated virtual power plant"><figcaption>Three-layer price-coordinated virtual power plant</figcaption></figure>
-<figure class="small"><img loading="lazy" src="images/research/vpp-map.png" alt="EV charging stations in the case study and their grid connection"><figcaption>EV charging stations in the case study and their grid connection</figcaption></figure>
-</div><figure><img loading="lazy" src="images/projects/vpp-mou-signing.webp" alt="MOU signing ceremony between SK South East Asia Investment and VinUniversity, April 2026"><figcaption>MOU signing ceremony between SK South East Asia Investment and VinUniversity, April 2026</figcaption></figure>
-</article>
-<article id="digital-twin">
-<h3>Advancing Sustainable EV Charging through Green Infrastructure and Smart Charging Techniques</h3>
-<p class="date">Oct. 2025 – Present</p>
-<p>I helped design a digital twin of the VinUniversity charging station. Our testbed designs included solar panels, wind generation and battery storage.</p>
-<p>We used measurements from the pilot station to test day-ahead battery schedules and minute-by-minute charging decisions in simulation. The controller read station data without sending commands to the equipment.</p>
-<div class="gallery pair">
-<figure><img loading="lazy" src="images/research/pilot-topology.png" alt="VinUniversity pilot station topology and proposed integration interfaces"><figcaption>VinUniversity pilot station topology and proposed integration interfaces</figcaption></figure>
-<figure><img loading="lazy" src="images/papers/digital-twin.png" alt="Supervisory digital twin architecture"><figcaption>Supervisory digital twin architecture</figcaption></figure>
-</div><h4>Station design and equipment</h4><div class="gallery equipment">
-<figure><img loading="lazy" src="images/smart-charging/station-overview.png" alt="Smart EV charging station with a solar canopy"><figcaption>Smart EV charging station with a solar canopy</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/render-station.png" alt="Design rendering of a station with solar canopy and wind turbine"><figcaption>Design rendering: station with solar canopy and wind turbine</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/render-canopy.png" alt="Design rendering of a solar canopy and charger"><figcaption>Design rendering: solar canopy and charger</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/solar-canopy.jpg" alt="Solar canopy structure"><figcaption>Solar canopy structure</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/station-equipment.png" alt="Station equipment and information board"><figcaption>Station equipment and information board</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/battery-cabinets.jpg" alt="Battery storage and electrical cabinet"><figcaption>Battery storage and electrical cabinet</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/chargers-control-panel.png" alt="Control panel, two AC chargers and battery unit"><figcaption>Control panel, two AC chargers and battery unit</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/wall-charger.png" alt="Charger between two parking bays"><figcaption>Charger between two parking bays</figcaption></figure>
-<figure><img loading="lazy" src="images/smart-charging/two-vehicles.jpg" alt="Two vehicles charging under the canopy"><figcaption>Two vehicles charging under the canopy</figcaption></figure>
+<section class="memoir" id="grids">
+<div><small>Da Nang · Sep. 2022 – Sep. 2025</small>
+<h2>DUT</h2>
+<p class="date">Research Intern<br>Faculty of Electrical Engineering<br>The University of Danang – University of Science and Technology<br>Dr. Trinh Trung Hieu</p></div>
+<div class="prose">
+<p>My first experiments with electric vehicles took place in MATLAB/Simulink. I modelled three charging configurations and compared the current each one drew from the grid. After adding a filter to the circuit, I could put two waveforms side by side and see what had changed.</p>
+<p>That work became a paper at the 2024 Student Forum. By my final year, I was working at a different scale. For my graduation thesis, I studied how power moves through a DC network with several terminals.</p>
+<p>In the charger model, I could follow the current through one circuit. In the network model, changing a converter setting at one terminal changed the power flows elsewhere. I had to look at the whole grid to tell whether a change helped.</p>
+<p>Outside the lab, I had a chance to see how operators monitor a power plant. The control room gave me a view of the plant as a whole. A cutaway model of the boiler showed what was happening inside a single piece of equipment.</p>
 </div>
-</article>
-<article id="khanh-hoa">
-<h3>Optimizing Green Transport Infrastructure with Smart EV Charging and Agent-based Modeling</h3>
-<p class="date">Khánh Hòa Province · Nha Trang Green Transformation initiative</p>
-<p>I contributed to a proposal for 20 smart charging points in collaboration with Khánh Hòa Province. The proposal uses AI and connected devices to manage charging.</p>
-<p>The planning model uses forecasts of EV adoption and agent-based traffic simulations to estimate charging demand by area. We assess potential sites against land use, grid capacity and voltage limits.</p>
-<div class="gallery pair">
-<figure><img loading="lazy" src="images/projects/ev-charging-framework.png" alt="Charging demand forecasts, station siting and grid checks"><figcaption>Research methodological framework for charging station planning</figcaption></figure>
-<figure><img loading="lazy" src="images/projects/ev-charging-simulation.png" alt="Agent-based simulation of EV charging on the VinUniversity campus"><figcaption>Agent-based simulation example on the VinUniversity campus, shown here to illustrate the planning method.</figcaption></figure>
-</div>
-</article>
-<article id="solar">
-<h3>Phong Dien III Solar Power Plant (50 MWp)</h3>
-<p class="date">Jul. 2025 – Oct. 2025</p>
-<p>I assessed solar resources and estimated the plant’s energy yield for a pre-feasibility study. I used PSS/E to evaluate power flows and developed options for connecting the plant to the national grid.</p>
-
-
-</article>
-<article id="wind">
-<h3>Thang Long Offshore Wind Farm (96 MW)</h3>
-<p class="date">Jun. 2025 – Oct. 2025</p>
-<p>I helped assess an offshore wind farm with sixteen 6 MW turbines. I prepared turbine specifications, operating guidelines and engineering documents covering grid integration, reliability and safety.</p>
-
-<figure class="small"><img loading="lazy" src="images/projects/thang-long-map.jpg" alt="Thang Long offshore wind evaluation zone. Map: Enterprize Energy"><figcaption>Thang Long offshore wind evaluation zone. Map: Enterprize Energy</figcaption></figure>
-</article>
+<div class="pictures dut-photos"><figure><img loading="lazy" src="images/research/group-visit.jpg" alt="Our group in front of a control room display"><figcaption>With fellow students during my time at DUT.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/control-room.jpg" alt="Operators at consoles facing a wall of screens"><figcaption>A view from the control room.</figcaption></figure>
+<figure><img loading="lazy" src="images/research/boiler-model.jpg" alt="Cutaway model of a boiler"><figcaption>A closer look inside a boiler.</figcaption></figure></div>
 </section>
 </main>
 <footer><div class="wrap"><div class="contact"><div><h2>Get in touch</h2><p>For research questions and collaboration, email me at <a href="mailto:tknhat2002@gmail.com">tknhat2002@gmail.com</a>.</p></div><div class="links"><a href="https://scholar.google.com/citations?user=Qp4QWn8AAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0009-0008-0888-4775">ORCID</a><a href="https://www.linkedin.com/in/tran-nhat-57b2b8274/">LinkedIn</a><a href="https://github.com/TranKimNhat">GitHub</a></div></div>

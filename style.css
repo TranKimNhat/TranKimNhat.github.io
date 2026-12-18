@@ -14,7 +14,7 @@ a,button,summary{color:var(--navy);text-decoration:none;font-weight:500;cursor:p
 a:hover,summary:hover,nav [aria-current]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
 :focus-visible{outline:3px solid #bc562e;outline-offset:4px}
 .skip{position:absolute;left:-999px}.skip:focus{left:5px;background:white}
-.cv,button{border:1px solid var(--navy);padding:6px 14px;border-radius:4px;background:none;font:inherit;font-size:15px}
+button{border:1px solid var(--navy);padding:6px 14px;border-radius:4px;background:none;font:inherit;font-size:15px}
 h1,h2,h3{font-family:var(--serif);line-height:1.14;font-weight:500;text-wrap:balance;letter-spacing:-.035em;margin:0}
 h1{font-size:clamp(46px,5.2vw,72px);margin:18px 0 24px}
 .hero:has(figure) h1{font-size:clamp(55px,6.6vw,90px)}
@@ -25,7 +25,7 @@ small{font:600 12px/1.5 Inter,Arial,sans-serif;text-transform:uppercase;letter-s
 .location:before{content:'';display:inline-block;border-radius:100%;background:var(--accent);width:7px;height:7px;margin-right:10px;vertical-align:2px}
 p,li{color:var(--dim)}
 p{margin:14px 0 20px}
-p a,li a,.links a,.actions a+a,.feature a,.bar>a:not(.brand,.cv){text-decoration:underline;text-decoration-color:#9caeb4;text-underline-offset:5px}
+p a,li a,.links a,.actions a+a,.feature a,.bar>a:not(.brand){text-decoration:underline;text-decoration-color:#9caeb4;text-underline-offset:5px}
 .hero,.feature,.paper{display:grid;grid-template-columns:1.38fr 1fr;gap:9%;align-items:center;padding:82px 0 94px}
 .hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:5px}
 .hero figure{position:relative}
@@ -101,7 +101,7 @@ header .bar{justify-content:center;padding:20px 0;gap:15px 35px}
 @media(max-width:740px){
 body{font-size:16px}.wrap{width:89%}
 header .bar{flex-direction:column;align-items:start}
-nav{width:100%;gap:10px 16px;font-size:14px}nav .cv{padding:0;border:none}
+nav{width:100%;gap:10px 16px;font-size:14px}
 .hero,.topics,.paper,.feature,.entry,.gallery{grid-template-columns:1fr;gap:25px}
 .hero,.heading{padding:46px 0}
 .hero figure,.hero>img{width:min(96%,430px);margin:20px auto 0}
@@ -134,29 +134,29 @@ section .bar{gap:14px}footer{margin-top:40px}
 .research-page h1{margin:60px 0 44px}
 .research-page section{padding:46px 0}
 .research-page article+article{border-top:1px solid var(--line);margin-top:38px;padding-top:38px}
-.experience article{display:grid;grid-template-columns:30% 1fr;gap:5%}
-.experience p:first-child{margin-top:0;color:var(--ink)}
-.experience figure{margin-top:25px}
-.experience img,.project-list article>figure img{width:100%;height:auto}
+.project-list article>figure img{width:100%;height:auto}
 .project-list article>figure{max-width:650px;margin:30px auto 0}
-.project-list h3,.project-list p{max-width:850px}
-.project-list h4{font:500 24px var(--serif);margin:32px 0 16px}
+.project-list h2,.project-list p{max-width:850px}
+.project-list h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+.project-list h3{font:500 24px var(--serif);margin:32px 0 16px}
 .project-list .gallery{margin:24px 0 0}
 .project-list .equipment img{padding:0;height:auto}
 .research-page figcaption{margin-bottom:0}
 .research-page p:last-child{margin-bottom:0}
 @media(max-width:740px){
- .experience article{display:block}
+
  .research-page h1{margin:35px 0 26px}
  .research-page section{padding:32px 0}
  .research-page .gallery img{height:auto}
- .research-page h3{overflow-wrap:anywhere;text-wrap:wrap}
+ .research-page h2,.research-page h3{overflow-wrap:anywhere;text-wrap:wrap}
 }
 
 .profile{padding-block:clamp(40px,5vw,72px)}
 .profile .links{margin-top:26px}
 #journey{padding-block:46px}
-#journey img{aspect-ratio:auto;background:none}
+#journey img{aspect-ratio:3/2;object-fit:contain;background:#edf0ed}
+#journey h3{font-size:24px;margin:6px 0 0}
+@media(max-width:740px){#journey img{aspect-ratio:auto}}
 #journey figcaption p{font-size:16px;line-height:1.6;margin:8px 0 0}
 .profile-footer{margin-top:12px;padding:24px 0}
 @media(max-width:740px){
@@ -164,3 +164,17 @@ section .bar{gap:14px}footer{margin-top:40px}
  .profile>img{margin-top:8px}
  #journey .diary{grid-template-columns:1fr}
 }
+.memoir{display:grid;grid-template-columns:minmax(210px,30%) minmax(0,1fr);column-gap:6%;row-gap:30px}
+.memoir h2{margin:12px 0 16px}
+.memoir .date{line-height:1.85}
+.memoir .prose p:first-child{margin-top:0}
+.memoir .prose p{color:var(--ink);line-height:1.78}
+.memoir .pictures{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.memoir img{width:100%;height:auto;border-radius:4px}
+.memoir .dut-photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:740px){
+ .memoir,.memoir .pictures{grid-template-columns:1fr;gap:18px}
+ .memoir .date{margin-bottom:0}
+ .profile .links{column-gap:13px}
+}
+@media(max-width:430px){nav{font-size:13px;gap:8px 12px}}
