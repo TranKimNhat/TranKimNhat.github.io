@@ -131,3 +131,6 @@ section .bar{gap:14px}footer{margin-top:40px}
 .heading .jump{font:15px/1.5 Inter,Arial,sans-serif}
 @media(max-width:950px){.diary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.diary{grid-template-columns:1fr;gap:34px}.diary img{aspect-ratio:auto}}
+
+@media(min-width:741px){.gallery.pair{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery.pair img{height:auto}}
+.project[id]{scroll-margin-top:24px}
