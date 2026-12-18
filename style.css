@@ -152,3 +152,15 @@ section .bar{gap:14px}footer{margin-top:40px}
  .research-page .gallery img{height:auto}
  .research-page h3{overflow-wrap:anywhere;text-wrap:wrap}
 }
+
+.profile{padding-block:clamp(40px,5vw,72px)}
+.profile .links{margin-top:26px}
+#journey{padding-block:46px}
+#journey img{aspect-ratio:auto;background:none}
+#journey figcaption p{font-size:16px;line-height:1.6;margin:8px 0 0}
+.profile-footer{margin-top:12px;padding:24px 0}
+@media(max-width:740px){
+ .profile{gap:18px}
+ .profile>img{margin-top:8px}
+ #journey .diary{grid-template-columns:1fr}
+}
